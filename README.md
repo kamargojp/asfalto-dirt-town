@@ -18,7 +18,14 @@ Needed by the **Asphalt Plant** and the **Spreader ES 14** on the Steam Workshop
 - Multiplayer has not been fully tested yet.
 - To remove it, close the game and run `REMOVE.bat`. It also turns "extended luau" off.
 
-**By hand:** install the Mod Loader, copy `arquivos/asfalto_macio` from the zip to the `mods` folder of the game, and set `extended luau = true` in `mod_configs/mod_loader.ini`.
+**Manual install (without the .bat)**
+1. Close the game and open its folder (Steam: right click Dirt Town > Manage > Browse local files).
+2. Download `DirtTownModLoader_4.1.4.zip` from the [official page](https://github.com/veilednet/DirtTownModLoader/releases/tag/v4.1.4) and copy `version.dll` next to `dirttown.exe`.
+3. Copy `arquivos/asfalto_macio` from our zip into the `mods` folder of the game (create it if missing).
+4. Start the game once, up to the menu, and close it.
+5. In `mod_configs/mod_loader.ini`, change `extended luau = false` to `extended luau = true`.
+
+**Antivirus warning?** The installer uses PowerShell to download the Mod Loader, and some antivirus programs may distrust that. The code is in [`arquivos/instalar.ps1`](arquivos/instalar.ps1). The Mod Loader is an unsigned file by another author and may also be flagged. Do not turn your antivirus off.
 
 ## Português
 
@@ -38,4 +45,11 @@ Necessário para a **Usina de Asfalto** e o **Espalhador ES 14** da Oficina da S
 - Ainda não foi bem testado com duas pessoas.
 - Para tirar, feche o jogo e clique em `REMOVE.bat`. Ele também desliga o "extended luau".
 
-**Na mão:** instale o Mod Loader, copie `arquivos/asfalto_macio` do zip para a pasta `mods` do jogo e coloque `extended luau = true` em `mod_configs/mod_loader.ini`.
+**Instalação manual (sem o .bat)**
+1. Feche o jogo e abra a pasta dele (Steam: botão direito em Dirt Town > Gerenciar > Ver arquivos locais).
+2. Baixe o `DirtTownModLoader_4.1.4.zip` na [página oficial](https://github.com/veilednet/DirtTownModLoader/releases/tag/v4.1.4) e copie o `version.dll` para o lado do `dirttown.exe`.
+3. Copie `arquivos/asfalto_macio` do nosso zip para a pasta `mods` do jogo (crie se não existir).
+4. Abra o jogo uma vez até o menu e feche.
+5. Em `mod_configs/mod_loader.ini`, troque `extended luau = false` por `extended luau = true`.
+
+**O antivírus reclamou?** O instalador usa o PowerShell para baixar o Mod Loader, e alguns antivírus podem desconfiar disso. O código está em [`arquivos/instalar.ps1`](arquivos/instalar.ps1). O Mod Loader é um arquivo sem assinatura, de outro autor, e também pode dar alerta. Não desligue o seu antivírus.

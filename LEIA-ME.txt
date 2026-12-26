@@ -1,0 +1,91 @@
+﻿MOD DO ASFALTO - DIRT TOWN 0.2.0
+Necessário para a Usina de Asfalto e o Espalhador ES 14.
+
+Escolha UM jeito: automático ou manual. O resultado é o mesmo.
+
+=== JEITO 1: AUTOMÁTICO ===
+1. Extraia este zip inteiro para uma pasta.
+2. Feche o Dirt Town.
+3. Clique em INSTALL.bat e aperte Enter. Espere aparecer PRONTO.
+4. Se inscreva nas máquinas na Oficina da Steam e abra o jogo.
+
+=== JEITO 2: MANUAL (sem usar o .bat) ===
+Use este se o seu antivírus reclamar do INSTALL.bat ou se preferir fazer na mão.
+
+1. Feche o Dirt Town.
+2. Abra a pasta do jogo: na Steam, botão direito em Dirt Town > Gerenciar > Ver arquivos locais.
+   É a pasta onde está o dirttown.exe.
+3. Baixe o DirtTownModLoader_4.1.4.zip na página oficial:
+   https://github.com/veilednet/DirtTownModLoader/releases/tag/v4.1.4
+   Copie o version.dll de dentro dele para a pasta do jogo, ao lado do dirttown.exe.
+4. Na pasta do jogo, abra a pasta "mods". Se não existir, crie.
+5. Deste zip, copie a pasta arquivos\asfalto_macio para dentro de "mods".
+   Tem que ficar assim: Dirt Town\mods\asfalto_macio\mod.toml
+6. Abra o jogo uma vez até o menu e feche. Isso cria o arquivo de opções.
+7. Na pasta do jogo, abra mod_configs\mod_loader.ini com o Bloco de Notas.
+   Troque   extended luau = false   por   extended luau = true   e salve.
+8. Se inscreva nas máquinas na Oficina da Steam e abra o jogo. No mapa, aperte F10.
+
+=== PARA TIRAR ===
+Automático: feche o jogo e clique em REMOVE.bat.
+Manual: feche o jogo, apague a pasta mods\asfalto_macio e volte para extended luau = false.
+Desligar o "extended luau" afeta outros mods que usam essa opção.
+
+=== SOBRE O ANTIVÍRUS ===
+O INSTALL.bat abre o PowerShell, baixa o Mod Loader da página oficial e copia arquivos para a
+pasta do jogo. Alguns antivírus podem desconfiar disso. O código está em arquivos\instalar.ps1 e
+pode ser lido no Bloco de Notas. O Mod Loader é de outro autor e também pode dar alerta, porque é
+um arquivo sem assinatura que se liga ao jogo. Não desligue o seu antivírus: se tiver dúvida, não instale.
+
+=== BOM SABER ===
+- O "extended luau" deixa qualquer mod mexer no terreno: entre só em sala de gente de confiança.
+- Todos na sala precisam deste mesmo mod do asfalto.
+- O concreto também fica com cor de asfalto, porque o asfalto rolado vira concreto no jogo.
+- Ainda não foi bem testado com duas pessoas.
+
+----------------------------------------------------------------------
+
+ASPHALT MOD - DIRT TOWN 0.2.0 (ENGLISH)
+Needed by the Asphalt Plant and the Spreader ES 14.
+
+Choose ONE way: automatic or manual. The result is the same.
+
+=== OPTION 1: AUTOMATIC ===
+1. Extract this whole zip to a folder.
+2. Close Dirt Town.
+3. Run INSTALL.bat and press Enter. Wait for DONE.
+4. Subscribe to the machines on the Steam Workshop and start the game.
+
+=== OPTION 2: MANUAL (without the .bat) ===
+Use this if your antivirus complains about INSTALL.bat, or if you prefer to do it by hand.
+
+1. Close Dirt Town.
+2. Open the game folder: in Steam, right click Dirt Town > Manage > Browse local files.
+   It is the folder with dirttown.exe.
+3. Download DirtTownModLoader_4.1.4.zip from its official page:
+   https://github.com/veilednet/DirtTownModLoader/releases/tag/v4.1.4
+   Copy version.dll from it to the game folder, next to dirttown.exe.
+4. In the game folder, open the "mods" folder. Create it if it does not exist.
+5. From this zip, copy the folder arquivos\asfalto_macio into "mods".
+   It must look like this: Dirt Town\mods\asfalto_macio\mod.toml
+6. Start the game once, up to the menu, and close it. This creates the options file.
+7. In the game folder, open mod_configs\mod_loader.ini with Notepad.
+   Change   extended luau = false   to   extended luau = true   and save.
+8. Subscribe to the machines on the Steam Workshop and start the game. In a map, press F10.
+
+=== TO REMOVE ===
+Automatic: close the game and run REMOVE.bat.
+Manual: close the game, delete the folder mods\asfalto_macio and set extended luau = false again.
+Turning "extended luau" off affects other mods that use it.
+
+=== ABOUT ANTIVIRUS WARNINGS ===
+INSTALL.bat opens PowerShell, downloads the Mod Loader from its official page and copies files to
+the game folder. Some antivirus programs may distrust that. The code is in arquivos\instalar.ps1
+and you can read it in Notepad. The Mod Loader is made by someone else and may also be flagged,
+because it is an unsigned file that hooks into the game. Do not turn your antivirus off: if in doubt, do not install.
+
+=== GOOD TO KNOW ===
+- "Extended luau" lets any mod change the terrain: only join rooms with people you trust.
+- Everyone in the room needs this same asphalt mod.
+- Concrete also gets the colour of asphalt, because rolled asphalt becomes concrete in the game.
+- Multiplayer has not been fully tested yet.
